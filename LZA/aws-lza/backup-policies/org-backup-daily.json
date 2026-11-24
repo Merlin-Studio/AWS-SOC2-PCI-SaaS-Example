@@ -14,7 +14,7 @@
           "start_backup_window_minutes": { "@@assign": "60" },
           "complete_backup_window_minutes": { "@@assign": "180" },
           "target_backup_vault_name": {
-            "@@assign": "central-vault"
+            "@@assign": "acmecorp-central-vault"
           },
           "lifecycle": {
             "delete_after_days":         { "@@assign": "365" },
