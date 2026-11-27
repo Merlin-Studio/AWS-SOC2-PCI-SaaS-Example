@@ -12,6 +12,8 @@ Generated:    2026-11-24T06:04:04.557522Z
 Profile: **STANDARD**
 Compliance: **CIS, PCI_DSS, ISO27001, SOC2**
 
+🏢 **Want Merlin Studio inside your own Google Cloud?** It can be installed in your organization's own GCP environment. Write to [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud) to arrange it.
+
 ---
 
 ## What's in this zip
@@ -205,3 +207,7 @@ trace* — what was added, why, and what triggered it.
 ## Next
 
 See **DEPLOYMENT_GUIDE.md** for the deploy-and-verify runbook tailored to each output format.
+
+---
+
+🏢 Merlin Studio can be installed in your own Google Cloud environment — [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud).
