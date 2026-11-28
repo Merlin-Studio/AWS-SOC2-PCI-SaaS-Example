@@ -6,7 +6,9 @@
         "ArnNotLikeIfExists": {
           "aws:PrincipalArn": [
             "arn:aws:iam::*:role/OrganizationAccountAccessRole",
-            "arn:aws:iam::*:role/AWSControlTowerExecution"
+            "arn:aws:iam::*:role/AWSControlTowerExecution",
+            "arn:aws:iam::*:role/AWSAccelerator*",
+            "arn:aws:iam::*:role/cdk-accel*"
           ]
         }
       },

@@ -15,9 +15,8 @@ AWS account ID (12 digits). Replace with the actual account number created by AW
 
 | Token | Files |
 |---|---|
-| `PLACEHOLDER_ACCOUNT_ID_Audit` | `aws-lza/iam-config.yaml` |
 | `PLACEHOLDER_ACCOUNT_ID_LogArchive` | `aws-lza/kms/central-logs-key-policy.json` |
-| `PLACEHOLDER_ACCOUNT_ID_Management` | `aws-lza/iam-config.yaml`, `aws-lza/kms/central-logs-key-policy.json` |
+| `PLACEHOLDER_ACCOUNT_ID_Management` | `aws-lza/kms/central-logs-key-policy.json` |
 
 ## EMAIL
 

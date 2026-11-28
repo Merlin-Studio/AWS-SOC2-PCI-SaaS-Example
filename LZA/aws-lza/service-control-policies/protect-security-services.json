@@ -7,6 +7,16 @@
         "cloudtrail:PutEventSelectors",
         "cloudtrail:UpdateTrail"
       ],
+      "Condition": {
+        "ArnNotLike": {
+          "aws:PrincipalArn": [
+            "arn:aws:iam::*:role/OrganizationAccountAccessRole",
+            "arn:aws:iam::*:role/AWSControlTowerExecution",
+            "arn:aws:iam::*:role/AWSAccelerator*",
+            "arn:aws:iam::*:role/cdk-accel*"
+          ]
+        }
+      },
       "Effect": "Deny",
       "Resource": "*",
       "Sid": "DenyDisableCloudTrail"
@@ -19,6 +29,16 @@
         "config:DeleteConfigRule",
         "config:DeleteOrganizationConfigRule"
       ],
+      "Condition": {
+        "ArnNotLike": {
+          "aws:PrincipalArn": [
+            "arn:aws:iam::*:role/OrganizationAccountAccessRole",
+            "arn:aws:iam::*:role/AWSControlTowerExecution",
+            "arn:aws:iam::*:role/AWSAccelerator*",
+            "arn:aws:iam::*:role/cdk-accel*"
+          ]
+        }
+      },
       "Effect": "Deny",
       "Resource": "*",
       "Sid": "DenyDisableConfig"
@@ -32,6 +52,16 @@
         "guardduty:DeleteMembers",
         "guardduty:StopMonitoringMembers"
       ],
+      "Condition": {
+        "ArnNotLike": {
+          "aws:PrincipalArn": [
+            "arn:aws:iam::*:role/OrganizationAccountAccessRole",
+            "arn:aws:iam::*:role/AWSControlTowerExecution",
+            "arn:aws:iam::*:role/AWSAccelerator*",
+            "arn:aws:iam::*:role/cdk-accel*"
+          ]
+        }
+      },
       "Effect": "Deny",
       "Resource": "*",
       "Sid": "DenyDisableGuardDuty"
@@ -43,6 +73,16 @@
         "securityhub:DeleteMembers",
         "securityhub:DisassociateMembers"
       ],
+      "Condition": {
+        "ArnNotLike": {
+          "aws:PrincipalArn": [
+            "arn:aws:iam::*:role/OrganizationAccountAccessRole",
+            "arn:aws:iam::*:role/AWSControlTowerExecution",
+            "arn:aws:iam::*:role/AWSAccelerator*",
+            "arn:aws:iam::*:role/cdk-accel*"
+          ]
+        }
+      },
       "Effect": "Deny",
       "Resource": "*",
       "Sid": "DenyDisableSecurityHub"
